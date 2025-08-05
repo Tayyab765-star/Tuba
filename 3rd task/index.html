@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>UDEVS Clothing Brand</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- Custom CSS (Optional) -->
+  <style>
+    .carousel-item img {
+      height: 400px;
+      object-fit: cover;
+      width: 100%;
+    }
+    .navbar-brand {
+      font-size: 1.8rem;
+      color: #0f2027;
+    }
+    .product-card {
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+    .product-card:hover {
+      transform: scale(1.03);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light px-4 shadow-sm">
+    <a class="navbar-brand fw-bold" href="index.html">UDEVS</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0 ms-4">
+        <!-- Summer Wear Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+            Summer Wear
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#mens-summer">Men's Wear</a></li>
+            <li><a class="dropdown-item" href="#womens-summer">Women's Wear</a></li>
+          </ul>
+        </li>
+
+        <!-- Winter Wear Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+            Winter Wear
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#mens-winter">Men's Wear</a></li>
+            <li><a class="dropdown-item" href="#womens-winter">Women's Wear</a></li>
+          </ul>
+        </li>
+      </ul>
+
+      <!-- Search Field -->
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+        <button class="btn btn-outline-primary" type="submit">Search</button>
+      </form>
+    </div>
+  </nav>
+<!-- Hero Section Carousel -->
+<div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="image/images (9).jpg" alt="Summer">
+    </div>
+    <div class="carousel-item">
+      <img src="image/images (10).jpg" class="d-block w-100" alt="Winter">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+
+  <!-- Optional Sections Below -->
+  <section class="container py-5">
+    <h2 class="text-center mb-4">Welcome to UDEVS Clothing</h2>
+    <p class="text-center">Explore premium quality clothing for every season. Stylish, affordable, and tailored to you.</p>
+  </section>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
